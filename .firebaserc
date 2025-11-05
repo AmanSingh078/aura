@@ -1,0 +1,17 @@
+{
+  "projects": {
+    "default": "client-01-a6574"
+  },
+  "targets": {
+    "client-01-a6574": {
+      "hosting": {
+        "client-01-a6574": [
+          "client-01-a6574"
+        ],
+        "aurameter-new-site": [
+          "aurameter-new-site"
+        ]
+      }
+    }
+  }
+}
